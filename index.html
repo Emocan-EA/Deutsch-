@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Almanca A1 – Sahne Sahne</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#e9f4f7;--card:#fff;--ink:#10222f;--mute:#5a6f7c;--bar:#10222f;--bar-t:#fff;--bar-m:#aebdc6;--y:#ffc61a;--ok:#1f9d63;--no:#d9473d;--line:#cfe0e6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1a24;--card:#12293a;--ink:#eaf4f8;--mute:#93aab8;--bar:#050d13;--line:#23405a}}
+:root[data-theme="dark"]{--bg:#0b1a24;--card:#12293a;--ink:#eaf4f8;--mute:#93aab8;--bar:#050d13;--line:#23405a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,sans-serif;line-height:1.5;font-size:16px}
+main{max-width:560px;margin:0 auto;padding:12px 14px 40px}
+h1{font-size:20px;margin:6px 0 10px}
+nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+nav button{flex:none;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}
+nav button.on{background:var(--y);border-color:var(--y);color:#10222f;font-weight:700}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}
+.sub{background:var(--bar);border-radius:10px;padding:10px 12px;margin:10px 0}
+.sub .de{color:var(--bar-t);font-size:18px;font-weight:600}
+.sub .tr{color:var(--bar-m);font-size:15px;margin-top:2px}
+.w{cursor:pointer;border-radius:4px;padding:0 1px}
+.w:active,.w.sel{background:var(--y);color:#10222f}
+#gl{position:sticky;bottom:8px;background:var(--y);color:#10222f;border-radius:12px;padding:10px 14px;margin-top:12px;font-weight:600;min-height:22px}
+button.b{border:0;background:var(--ink);color:var(--bg);border-radius:10px;padding:9px 14px;font:inherit;cursor:pointer;margin:4px 6px 0 0}
+button.b.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.fc{min-height:140px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:26px;font-weight:700;cursor:pointer;user-select:none}
+.fc small{font-size:14px;color:var(--mute);font-weight:400;margin-top:6px}
+.pair{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:600}
+.pair span.a{flex:1}.pair span.z{flex:1;text-align:right}
+.pair i{color:var(--mute);font-style:normal;font-size:14px}
+.mut{color:var(--mute);font-size:14px}
+.opt{display:block;width:100%;text-align:left;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:11px;margin:7px 0;font:inherit;cursor:pointer}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 20%,var(--card))}
+.opt.no{border-color:var(--no);background:color-mix(in srgb,var(--no) 20%,var(--card))}
+.rule h3{margin:0 0 6px;font-size:17px}
+.rule p{margin:4px 0}
+.ex{border-left:4px solid var(--y);padding:2px 10px;margin:6px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Almanca A1 – sahne sahne</h1>
+<nav id="nav"></nav>
+<div id="v"></div>
+</main>
+<script>
+const raw=`ich:ben
+du:sen
+er:o (erkek / eril)
+wir:biz
+und:ve
+aber:ama
+nicht:değil
+ja:evet
+nein:hayır
+danke:teşekkürler
+hallo:merhaba
+dir:sana, senin için
+bin:(sein) -im, -ım
+ist:(sein) -dir, -dır
+hast:(haben) sende var
+habe:(haben) bende var
+heiße:(heißen) adım … (ismim)
+heißt:(heißen) adı …
+komme:(kommen) geliyorum
+komm:gel!
+kommen:gelmek
+gehen:gitmek
+kann:(können) yapabilir
+das:bu, şu
+zurück:geri
+aus:-den, -dan
+wie:nasıl
+geht’s:nasıl gidiyor? (Wie geht’s? = Nasılsın?)
+Hunger:açlık (Ich habe Hunger = Açım)
+Angst:korku
+keine:hiç … yok (kein’in dişil hâli)
+kein:hiç … yok (değil)
+einen:bir (eril, -i hâli)
+das Brot:ekmek
+der Apfel:elma
+das Haus:ev
+der Berg:dağ
+Berlin:Berlin
+groß:büyük, uzun boylu
+klein:küçük
+rot:kırmızı
+alt:eski, yaşlı
+neu:yeni
+gut:iyi
+schlecht:kötü
+heiß:sıcak, kızgın
+kalt:soğuk
+hoch:yüksek
+niedrig:alçak
+schnell:hızlı
+langsam:yavaş
+hell:aydınlık, açık renk
+dunkel:karanlık
+lang:uzun
+kurz:kısa
+früh:erken
+spät:geç
+müde:yorgun
+wach:uyanık
+schön:güzel
+hässlich:çirkin
+offen:açık
+geschlossen:kapalı
+hier:burada
+dort:orada`;
+const G={};raw.split("\n").forEach(l=>{const i=l.indexOf(":");const d=l.slice(0,i),t=l.slice(i+1);G[d.replace(/^(der|die|das) /,"").toLowerCase()]={d,t}});
+const ANT=[["groß","klein"],["gut","schlecht"],["alt","neu"],["heiß","kalt"],["hoch","niedrig"],["schnell","langsam"],["ja","nein"],["kommen","gehen"],["hell","dunkel"],["lang","kurz"],["früh","spät"],["müde","wach"],["schön","hässlich"],["offen","geschlossen"],["hier","dort"]];
+const tr=k=>G[k.toLowerCase()].t;
+const SC=[
+{t:"1 · Tanışma",l:[["Hallo! Ich bin Mo. Wie heißt du?","Merhaba! Ben Mo. Adın ne?"],["Ich heiße Kuki. Ich komme aus Berlin.","Adım Kuki. Berlin’den geliyorum."],["Wie geht’s?","Nasılsın?"],["Gut, danke! Und dir?","İyiyim, teşekkürler! Ya sen?"]]},
+{t:"2 · Karnım aç",l:[["Ich habe Hunger. Hast du Brot?","Açım. Ekmeğin var mı?"],["Nein, ich habe kein Brot. Ich habe einen Apfel.","Hayır, ekmeğim yok. Bir elmam var."],["Der Apfel ist groß und rot.","Elma büyük ve kırmızı."],["Ja, er ist gut!","Evet, iyi!"]]},
+{t:"3 · Dağ",l:[["Ich kann das nicht! Komm zurück!","Bunu yapamam! Geri gel!"],["Keine Angst! Der Berg ist nicht hoch.","Korkma! Dağ yüksek değil."],["Aber ich bin klein!","Ama ben küçüğüm!"],["Wir gehen langsam.","Yavaş gidiyoruz."]]}];
+const RU=[
+["sein (olmak)","<div class='ex'>ich <b>bin</b> · du <b>bist</b> · er/sie/es <b>ist</b><br>wir <b>sind</b> · ihr <b>seid</b> · sie <b>sind</b></div><p>Ich bin müde. (Yorgunum.)</p>"],
+["haben (sahip olmak)","<div class='ex'>ich <b>habe</b> · du <b>hast</b> · er/sie/es <b>hat</b><br>wir <b>haben</b> · ihr <b>habt</b> · sie <b>haben</b></div><p>Ich habe Hunger. (Açım, kelimesi kelimesine: açlığım var.)</p>"],
+["Fiil 2. sırada","<p>Düz cümlede çekimli fiil <b>her zaman 2. yerdedir</b>. Türkçedeki gibi sonda değil.</p><div class='ex'>Ich komme aus Berlin.<br>Aus Berlin <b>komme</b> ich. (başa başka şey geçse de fiil 2.)</div>"],
+["der / die / das","<p>Her isimin bir cinsiyeti var: <b>der</b> (eril), <b>die</b> (dişil), <b>das</b> (nötr). İsmi hep artikeliyle öğren.</p><div class='ex'>der Apfel · die Banane · das Brot</div><p>“Bir” için: <b>ein</b> (der/das), <b>eine</b> (die). Doğrudan nesnede eril: ein → <b>einen</b>.</p><div class='ex'>Ich habe <b>einen</b> Apfel.</div>"],
+["nicht ve kein","<p><b>kein</b> isimleri olumsuzlar (… yok). <b>nicht</b> fiili, sıfatı ya da cümleyi olumsuzlar (… değil).</p><div class='ex'>Ich habe <b>kein</b> Brot. (Ekmeğim yok.)<br>Der Berg ist <b>nicht</b> hoch. (Dağ yüksek değil.)</div>"],
+["Soru kuralları","<p>W-sorularında soru sözcüğü başta, fiil hemen arkasında. Evet/hayır sorusunda fiil en başta.</p><div class='ex'><b>Wie</b> heißt du? (Adın ne?)<br><b>Hast</b> du Brot? (Ekmeğin var mı?)</div><p>Diğer sorular: was (ne), wer (kim), wo (nerede), woher (nereden).</p>"]];
+const tabs=[["s","Sahneler"],["k","Kelimeler"],["z","Zıtlar"],["g","Gramer"],["q","Test"],["c","Klip"]];
+let cur="s",sc=0,showTr=true,ci=0,flip=false,qs={n:0,ok:0,mode:"z"};
+const $=id=>document.getElementById(id);
+function nav(){$("nav").innerHTML=tabs.map(t=>`<button class="${t[0]==cur?"on":""}" onclick="go('${t[0]}')">${t[1]}</button>`).join("")}
+function go(t){cur=t;nav();R()}
+function esc(s){return s}
+function R(){({s:scenes,k:cards,z:antPage,g:gram,q:quiz,c:clip})[cur]()}
+function scenes(){
+let h=`<div>${SC.map((s,i)=>`<button class="b ${i==sc?"":"alt"}" onclick="sc=${i};R()">${s.t}</button>`).join("")}</div>`;
+h+=SC[sc].l.map(l=>`<div class="sub"><div class="de">${l[0].split(/(\s+)/).map(w=>{const k=w.replace(/[.,!?]/g,"");return k&&/\S/.test(w)?`<span class="w" onclick="gl(this,'${k.replace(/'/g,"")}')">${w}</span>`:w}).join("")}</div>${showTr?`<div class="tr">${l[1]}</div>`:""}</div>`).join("");
+h+=`<button class="b alt" onclick="showTr=!showTr;R()">${showTr?"Çeviriyi gizle":"Çeviriyi göster"}</button><p class="mut">Bir kelimeye dokun, anlamı altta çıksın.</p><div id="gl">Kelimeye dokun</div>`;
+$("v").innerHTML=h}
+function gl(el,k){document.querySelectorAll(".w.sel").forEach(e=>e.classList.remove("sel"));el.classList.add("sel");const g=G[k.toLowerCase()];$("gl").textContent=g?g.d+" = "+g.t:k+" = (listede yok)"}
+function cards(){const ks=Object.keys(G),k=G[ks[ci]];
+$("v").innerHTML=`<div class="card fc" onclick="flip=!flip;cards()">${flip?k.t:k.d}<small>${flip?"Almancası için dokun":"Anlamı için dokun"}</small></div><div><button class="b alt" onclick="ci=(ci-1+${ks.length})%${ks.length};flip=false;cards()">Önceki</button><button class="b" onclick="ci=(ci+1)%${ks.length};flip=false;cards()">Sonraki</button><button class="b alt" onclick="ci=Math.floor(Math.random()*${ks.length});flip=false;cards()">Karışık</button></div><p class="mut">${ci+1} / ${ks.length}</p>`}
+function antPage(){$("v").innerHTML=`<p class="mut">Zıt anlamlıları çiftler hâlinde öğren.</p>`+ANT.map(a=>`<div class="card"><div class="pair"><span class="a">${G[a[0]].d}</span><i>↔</i><span class="z">${G[a[1]].d}</span></div><div class="pair mut"><span class="a">${tr(a[0])}</span><span class="z">${tr(a[1])}</span></div></div>`).join("")}
+function gram(){$("v").innerHTML=RU.map(r=>`<div class="card rule"><h3>${r[0]}</h3>${r[1]}</div>`).join("")}
+function pick(a){return a[Math.floor(Math.random()*a.length)]}
+function shuffle(a){return a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1])}
+function quiz(){
+const adjs=ANT.flat();let q,opts,ans;
+if(qs.mode=="z"){const p=pick(ANT),sw=Math.random()<.5,w=sw?p[1]:p[0];ans=sw?p[0]:p[1];q=`<b>${G[w].d}</b> kelimesinin zıttı hangisi?`;opts=shuffle([ans,...shuffle(adjs.filter(x=>x!=ans&&x!=w)).slice(0,3)]).map(k=>[k,G[k].d])}
+else{const ks=Object.keys(G),w=pick(ks);ans=w;q=`<b>${G[w].t}</b> Almancada hangisi?`;opts=shuffle([w,...shuffle(ks.filter(x=>x!=w)).slice(0,3)]).map(k=>[k,G[k].d])}
+$("v").innerHTML=`<div><button class="b ${qs.mode=="z"?"":"alt"}" onclick="qs.mode='z';quiz()">Zıt anlamlı</button><button class="b ${qs.mode=="a"?"":"alt"}" onclick="qs.mode='a';quiz()">Anlam bulma</button></div><div class="card"><p>${q}</p>${opts.map(o=>`<button class="opt" data-k="${o[0]}" onclick="ans(this,'${ans}')">${o[1]}</button>`).join("")}</div><p class="mut">Skor: ${qs.ok} / ${qs.n}</p><div id="nx"></div>`}
+function ans(el,a){document.querySelectorAll(".opt").forEach(o=>{o.disabled=true;if(o.dataset.k==a)o.classList.add("ok")});qs.n++;if(el.dataset.k==a)qs.ok++;else el.classList.add("no");$("nx").innerHTML=`<button class="b" onclick="quiz()">Sonraki soru</button>`}
+let CU="",CT="0:02 | Hallo! Wie geht’s? | Merhaba! Nasılsın?\n0:06 | Ich habe Hunger. | Açım.",CL=[],CI=-1;
+function clip(){
+$("v").innerHTML=`<div class="card"><p>Kendi klibini telefonundan seç. Video yüklenmez, sadece cihazında oynar.</p><input type="file" accept="video/*" id="vf"><video id="vp" controls playsinline style="width:100%;border-radius:10px;margin-top:8px;max-height:260px;background:#000"></video><div class="sub" id="cs"><div class="de">Altyazı burada görünecek</div></div><button class="b alt" onclick="rep()">Satırı tekrarla</button><div id="gl">Kelimeye dokun</div></div><div class="card"><p>Her satıra <b>dakika:saniye | Almanca | Türkçe</b> yaz:</p><textarea id="ct" rows="6" style="width:100%;box-sizing:border-box;font:inherit;font-size:14px;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:8px">${CT}</textarea><button class="b" onclick="clipGo()">Altyazıları uygula</button></div>`;
+const v=$("vp");if(CU)v.src=CU;
+$("vf").onchange=e=>{const f=e.target.files[0];if(f){CU=URL.createObjectURL(f);v.src=CU}};
+v.ontimeupdate=()=>{let k=-1;CL.forEach((l,i)=>{if(l[0]<=v.currentTime)k=i});if(k!=CI){CI=k;const l=CL[k];$("cs").innerHTML=l?`<div class="de">${l[1].split(/(\s+)/).map(w=>{const q=w.replace(/[.,!?]/g,"");return q&&/\S/.test(w)?`<span class="w" onclick="gl(this,'${q.replace(/'/g,"")}')">${w}</span>`:w}).join("")}</div><div class="tr">${l[2]||""}</div>`:`<div class="de">…</div>`}};
+clipGo()}
+function clipGo(){const t=$("ct");if(t)CT=t.value;CL=CT.split("\n").map(s=>s.split("|").map(x=>x.trim())).filter(a=>/^\d+:\d+$/.test(a[0])&&a[1]).map(a=>{const m=a[0].split(":");return[+m[0]*60+ +m[1],a[1],a[2]]}).sort((p,q)=>p[0]-q[0]);CI=-2}
+function rep(){const v=$("vp");if(CL[CI]){v.currentTime=CL[CI][0];v.play()}}
+nav();R();
+</script>
+</body>
+</html>
